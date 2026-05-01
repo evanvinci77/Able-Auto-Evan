@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Able Auto Repair | Pensacola</title>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+	<!--my css style below-->
+
+	<style>
+		/* 
+   Font scale used: Major Third 
+   Base size: 16px (1rem)
+   Scale: 1.000, 1.250, 1.563, 1.953, 2.441, 3.052, 3.815
+*/
+
+		body {
+			background-color: #000;
+			color: #fff;
+			font-family: 'Inter', sans-serif;
+			font-size: 1rem;
+		}
+
+		h1,
+		.display-1 {
+			font-size: clamp(3rem, 10vw, 5rem);
+			font-weight: 900;
+		}
+
+		h2,
+		.display-3 {
+			font-size: clamp(2rem, 6vw, 3rem);
+			font-weight: 800;
+		}
+
+		h3 {
+			font-size: clamp(1.5rem, 4vw, 1.953rem);
+		}
+
+		.small,
+		.text-secondary,
+		footer a {
+			font-size: 0.8rem;
+		}
+
+		.nav-link {
+			font-size: 0.75rem;
+			text-transform: uppercase;
+			font-weight: bold;
+			letter-spacing: 1px;
+		}
+
+		.hero-section {
+			height: 80vh;
+			background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+				url('images/main.jpg') no-repeat center center/cover;
+			display: flex;
+			align-items: center;
+		}
+
+		.text-red {
+			color: #e11d48;
+		}
+
+		.btn-red-outline {
+			border: 2px solid #fff;
+			color: #fff;
+			border-radius: 0;
+			font-weight: bold;
+			text-transform: uppercase;
+		}
+
+		.btn-red-outline:hover {
+			background: #fff;
+			color: #000;
+		}
+
+		.btn-white {
+			background: #fff;
+			color: #000;
+			border-radius: 0;
+			font-weight: bold;
+			text-transform: uppercase;
+		}
+
+		.btn-white:hover {
+			background: #e11d48;
+			color: #fff;
+		}
+
+		.card-img-top {
+			height: 200px;
+			object-fit: cover;
+			filter: grayscale();
+			transition: 0.3s;
+		}
+
+		.card-img-top:hover {
+			filter: grayscale(0%);
+		}
+
+		footer a {
+			color: #e11d48;
+			text-decoration: none;
+			font-weight: bold;
+		}
+
+		footer a:hover {
+			color: #fff;
+		}
+
+		/* Mobile*/
+		@media (max-width: 767px) {
+			body {
+				text-align: center;
+				padding: 20px;
+			}
+
+			.navbar-brand {
+				margin-bottom: 10px;
+			}
+
+			.navbar-nav {
+				align-items: center;
+			}
+
+			.row {
+				text-align: center;
+			}
+
+			.btn {
+				display: block;
+				margin: 10px auto;
+			}
+
+			img {
+				margin-left: auto;
+				margin-right: auto;
+				display: block;
+			}
+		}
+	</style>
+</head>
+
+<body>
+
+	<nav class="navbar navbar-expand-lg navbar-dark bg-black border-bottom border-secondary py-3">
+		<div class="container">
+			<a class="navbar-brand fw-black" href="#">LOGO</a>
+			<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+				<span class="navbar-toggler-icon"></span>
+			</button>
+			<div class="collapse navbar-collapse" id="navbarNav">
+				<ul class="navbar-nav ms-auto gap-3">
+					<li class="nav-item"><a class="nav-link" href="#">Appointments</a></li>
+					<li class="nav-item"><a class="nav-link" href="#">Maintenance & Repair</a></li>
+					<li class="nav-item"><a class="nav-link"
+							href="block-content-shop-cart-quantity.html">Inspections</a></li>
+					<li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
+					<li class="nav-item"><a class="nav-link" href="#">Reviews</a></li>
+				</ul>
+			</div>
+		</div>
+	</nav>
+
+	<header class="hero-section">
+		<div class="container">
+			<h1 class="display-1 fw-black">Welcome to <br><span class="text-red">Able Auto!</span></h1>
+			<button class="btn btn-white px-4 py-2 mt-4">Schedule an Appointment</button>
+		</div>
+	</header>
+
+	<section class="py-5 text-center container">
+		<div class="row justify-content-center">
+			<div class="col-md-8">
+				<h2 class="fw-bold mb-4">Able Auto Repair: A Pensacola Mechanic You’re Able to Trust!</h2>
+				<p class="text-secondary small">Looking for a great mechanic in Pensacola? A full service auto repair
+					center where you can find a Pensacola mechanic you can trust? We look no further! Whether you need
+					tires, brakes, oil changes, or any automotive service... we're Able to help.</p>
+			</div>
+		</div>
+	</section>
+
+	<section class="py-5 container">
+		<div class="row g-4 text-center">
+			<div class="col-md-4">
+				<img src="images/personal.png" class="card-img-top mb-3" alt="Personal">
+				<h3 class="fw-bold">Personal Vehicles</h3>
+				<a href="#" class="text-red text-uppercase small fw-bold">Learn More</a>
+			</div>
+			<div class="col-md-4">
+				<img src="images/commercial.png" class="card-img-top mb-3" alt="Commercial">
+				<h3 class="fw-bold">Commercial Services</h3>
+				<a href="#" class="text-red text-uppercase small fw-bold">Learn More</a>
+			</div>
+			<div class="col-md-4">
+				<img src="images/vehicleinspections.png" class="card-img-top mb-3" alt="Inspections">
+				<h3 class="fw-bold">Vehicle Inspections</h3>
+				<a href="block-content-shop-cart-quantity.html" class="text-red text-uppercase small fw-bold">Learn
+					More</a>
+			</div>
+		</div>
+		<div class="text-center mt-5">
+			<button class="btn btn-red-outline px-5">Schedule an Appointment</button>
+		</div>
+	</section>
+
+	<section class="py-5 bg-black">
+		<div class="container">
+			<h2 class="text-center fw-black mb-5">In and Out in record time!</h2>
+			<div class="row align-items-center">
+				<div class="col-md-6 mb-4 mb-md-0">
+					<img src="images/11601.jpg" class="img-fluid" alt="Quick service">
+				</div>
+				<div class="col-md-6">
+					<p class="text-secondary mb-4">At Able Auto Repair Pensacola, our staff of fully trained and
+						certified automotive mechanics believe that you come
+						first. We also believe that you should be able to visit our shop and leave with most repairs and
+						services completed
+						right the first time, and in record time. To us, Value is more than just the final price. It’s
+						the Quality work you
+						receive at a reasonable Price with award-winning Customer Service. With that formula for success
+						in mind we’re able to
+						get most of our clients in the shop and back out on the road in record time!</p>
+					<button class="btn btn-white">Schedule an Appointment</button>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="py-5 text-center">
+		<div class="container">
+			<h2 class="fw-black mb-5">Numbers you're <span class="text-red">ABLE</span> to trust</h2>
+			<div class="row">
+				<div class="col-md-4 mb-4">
+					<div class="display-3 fw-black">18</div>
+					<div class="text-red small fw-bold text-uppercase">Years in Business</div>
+				</div>
+				<div class="col-md-4 mb-4">
+					<div class="display-3 fw-black">21,547</div>
+					<div class="text-red small fw-bold text-uppercase">Services Completed</div>
+				</div>
+				<div class="col-md-4 mb-4">
+					<div class="display-3 fw-black">4</div>
+					<div class="text-red small fw-bold text-uppercase">Expert Technicians</div>
+				</div>
+			</div>
+			<button class="btn btn-white mt-4 px-5">More Info</button>
+		</div>
+	</section>
+
+	<div class="bg-white text-black py-4 text-center">
+		<h2 class="fw-black m-0 uppercase">Backed by our <span class="text-red">100% Satisfaction Guarantee!</span></h2>
+	</div>
+
+	<footer class="py-5 container">
+		<div class="row justify-content-center">
+			<div class="col-md-4 mb-4">
+				<p class="fw-bold mb-4">Quick Links</p>
+				<div class="d-flex flex-column gap-2">
+					<a href="#">Home Page</a>
+					<a href="#">Client Login</a>
+					<a href="#">Automotive Repair</a>
+					<a href="#">Preventative Maintenance</a>
+					<a href="block-content-shop-cart-quantity.html">Vehicle Inspections</a>
+
+				</div>
+			</div>
+			<div class="col-md-4 mb-4">
+				<p class="fw-bold mb-4">Popular Pages</p>
+				<div class="d-flex flex-column gap-2">
+					<a href="#">Special Offers</a>
+					<a href="#">Location & Directions</a>
+					<a href="#">Reviews</a>
+					<a href="#">Contact Us</a>
+				</div>
+			</div>
+		</div>
+		<div id="copyrights" class="dark border-top border-light border-opacity-10 bg-transparent">
+			<div class="container">
+
+				<div class="row justify-content-center">
+					<div class="col-auto">
+						Copyright © 2026 Able Auto Repair
+						Pensacola LLC | Privacy Policy
+					</div>
+				</div>
+			</div>
+		</div>
+	</footer>
+
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
